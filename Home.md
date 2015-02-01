@@ -55,13 +55,13 @@ To build them, use:
 
 [Reading a program symbol table with Ada BFD](http://blog.vacs.fr/index.php?post/2012/11/03/Reading-a-program-symbol-table-with-Ada-Bfd)
 
-[bfd.ads](../blob/src/bfd.ads) Global definitions, error handlers
+[bfd.ads](../blob/master/src/bfd.ads) Global definitions, error handlers
 
-[bfd-files.ads](../blob/src/bfd-files.ads) Opening and managing BFD files
+[bfd-files.ads](../blob/master//src/bfd-files.ads) Opening and managing BFD files
 
-[bfd-sections.ads](../blob/src/bfd-sections.ads) Reading the ELF/COFF sections
+[bfd-sections.ads](../blob/master/src/bfd-sections.ads) Reading the ELF/COFF sections
 
-[bfd-symbols.ads](../blob/src/bfd-symbols.ads) Reading and getting access to the symbol table
+[bfd-symbols.ads](../blob/master/src/bfd-symbols.ads) Reading and getting access to the symbol table
 
-[bfd-disassembler.ads](../blob/src/bfd-disassembler.ads) Using the binutils opcodes disassembler
+[bfd-disassembler.ads](../blob/master/src/bfd-disassembler.ads) Using the binutils opcodes disassembler
 
