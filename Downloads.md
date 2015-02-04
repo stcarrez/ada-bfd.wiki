@@ -1,5 +1,7 @@
 ## Latest version
-| [ada-bfd-1.0.1.tar.gz](http://download.vacs.fr/ada-bfd/ada-bfd-1.0.1.tar.gz")|_Dec 2014_|
+| Download|Date|SHA1|
+|---------|----|----|
+|[ada-bfd-1.0.1.tar.gz](http://download.vacs.fr/ada-bfd/ada-bfd-1.0.1.tar.gz")|_Dec 2014_|dc90b2077d870edfaabef8ecc06c74120b479f6f|
 
 <table width="100%">
 <tr>
