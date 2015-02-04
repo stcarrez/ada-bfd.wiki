@@ -6,4 +6,12 @@
 SHA1     fa939536086cb08fa455b07f902e392d4cb383c0
 
 ## Old versions
-* [ada-bfd-1.0.0.tar.gz](http://download.vacs.fr/ada-bfd/ada-bfd-1.0.0.tar.gz) _Nov 2012_
+[ada-bfd-1.0.0.tar.gz](http://download.vacs.fr/ada-bfd/ada-bfd-1.0.0.tar.gz)
+   (200K)   _Nov 2012_
+
+SHA1     8c5298536683a4d7445129c954536fa860977fa4
+
+[BfdAda-0.9.tar.gz](http://download.vacs.fr/ada-bfd/BfdAda-0.9.tar.gz)
+   (96K)   _May 2006_
+
+SHA1     f7c4786a10fe884bcae12229b9f897dc6c2e4602
