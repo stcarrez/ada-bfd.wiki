@@ -11,6 +11,8 @@ SHA1     fa939536086cb08fa455b07f902e392d4cb383c0
 
 SHA1     8c5298536683a4d7445129c954536fa860977fa4
 
+----
+
 [BfdAda-0.9.tar.gz](http://download.vacs.fr/ada-bfd/BfdAda-0.9.tar.gz)
    (96K)   _May 2006_
 
