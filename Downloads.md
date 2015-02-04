@@ -2,7 +2,7 @@
 <table width="100%">
 <tr>
  <td>
-    [ada-bfd-1.0.1.tar.gz](http://download.vacs.fr/ada-bfd/ada-bfd-1.0.1.tar.gz)
+    <a href="http://download.vacs.fr/ada-bfd/ada-bfd-1.0.1.tar.gz">ada-bfd-1.0.1.tar.gz</a>
  </td>
  <td>
      _Dec 2014_
