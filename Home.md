@@ -12,6 +12,9 @@ The `Ada BFD` library allows to:
   * use the BFD disassembler
 
 ## NEWS
+### Version 1.1.0 - May 2015
+  * Add support to use the demangler
+
 ### Version 1.0.1 - Dec 2014
   * Fix build with binutils > 2.24
   * Add support for debian package creation
