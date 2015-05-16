@@ -1,7 +1,7 @@
 # NetBSD build instruction
 
 The BFD Ada Binding was compiled for NetBSD 5.1 and NetBSD 6.1.
-(See latest build: [http://jenkins.vacs.fr/view/NetBSD/job/NetBSD-Ada-BFD/ NetBSD-Ada-BFD build])
+(See latest build: [NetBSD-Ada-BFD build](http://jenkins.vacs.fr/view/NetBSD/job/NetBSD-Ada-BFD/))
 
 ## Prequisites
 
